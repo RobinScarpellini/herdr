@@ -22,4 +22,8 @@ mv -f "$BIN.new" "$BIN"
 
 "$BIN" --version
 "$BIN" config check
+if "$BIN" status server >/dev/null 2>&1; then
+  "$BIN" server live-handoff --import-exe "$BIN" || true
+  "$BIN" server reload-config >/dev/null 2>&1 || true
+fi
 echo "Installed patched herdr -> $BIN"
