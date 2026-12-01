@@ -341,6 +341,32 @@ impl Palette {
         }
     }
 
+    /// High Contrast Dark — obsidian black background with crisp white text and vivid accents.
+    pub fn high_contrast() -> Self {
+        Self {
+            accent_fg: None,
+            accent: Color::Rgb(0, 229, 255), // electric cyan
+            panel_bg: Color::Rgb(8, 9, 12),
+            sidebar_bg: Color::Reset,
+            active_row_bg: Color::Rgb(31, 36, 48),
+            selection_bg: Color::Rgb(0, 75, 122),
+            surface0: Color::Rgb(20, 23, 31),
+            surface1: Color::Rgb(38, 44, 58),
+            surface_dim: Color::Rgb(0, 0, 0),
+            overlay0: Color::Rgb(138, 149, 168),
+            overlay1: Color::Rgb(166, 177, 194),
+            text: Color::Rgb(255, 255, 255),
+            subtext0: Color::Rgb(226, 232, 240),
+            mauve: Color::Rgb(214, 140, 255),
+            green: Color::Rgb(76, 255, 136),
+            yellow: Color::Rgb(255, 212, 59),
+            red: Color::Rgb(255, 92, 108),
+            blue: Color::Rgb(92, 200, 255),
+            teal: Color::Rgb(61, 242, 216),
+            peach: Color::Rgb(255, 155, 66),
+        }
+    }
+
     /// Nord — frosty blue palette.
     pub fn nord() -> Self {
         Self {
@@ -663,6 +689,7 @@ impl Palette {
             "tokyo-night-day" => Some(Self::tokyo_night_day()),
             "dracula" => Some(Self::dracula()),
             "darcula" => Some(Self::darcula()),
+            "high-contrast" => Some(Self::high_contrast()),
             "nord" => Some(Self::nord()),
             "gruvbox" => Some(Self::gruvbox()),
             "gruvbox-light" => Some(Self::gruvbox_light()),
